@@ -1,7 +1,7 @@
 |               User's Photos         |||
 | ------------- |:-------------|:-------------|
 |   GET |   https://rdc-snaptrack.c9users.io/api/photos   | ciao | 
-|   Headers | Authorization : Bearer {Access Token} |
+|   Headers | Authorization : Bearer {Access Token} | uff |
 Response:
 ```
 {
