@@ -1,7 +1,7 @@
-|               User's Photos         |||
+|               Entita          |Descrizione | Attributi | Identificatori | 
 | ------------- |:-------------|:-------------|
-|   GET |   https://rdc-snaptrack.c9users.io/api/photos   | ciao | 
-|   Headers | Authorization : Bearer {Access Token} | uff |
+|   GET |   https://rdc-snaptrack.c9users.io/api/photos   | ciao ||
+|   Headers | Authorization : Bearer {Access Token} ||
 Response:
 ```
 {
