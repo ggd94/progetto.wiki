@@ -1,6 +1,21 @@
-|               Entita          |Descrizione | Attributi | Identificatori | 
+|               Entity        |Description  | Attributes | Identifiers | 
 | ------------- |:-------------|:-------------|:-------------|
-|   GET |   https://rdc-snaptrack.c9users.io/api/photos   | ciao ||
+|   User |   Application's client   | id
+                                      name
+                                      email
+                                      created_at
+                                      update_at
+                                      password_digest
+                                      remember_digest
+                                      activation_digest
+                                      activated
+                                      activated_at
+                                      reset_digest
+                                      reset_sent_at
+                                      provider
+                                      uid
+                                      facebook_digest
+                                                     | {id(PK),email}|
 |   Headers | Authorization : Bearer {Access Token} ||
 Response:
 ```
